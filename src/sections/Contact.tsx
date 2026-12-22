@@ -104,8 +104,8 @@ export function Contact({ presetProjectType }: ContactProps) {
       <div className="section-padding">
         <SectionHeading
           badge="Contact"
-          title="Start a Project"
-          subtitle="Tell me about your project and I'll get back to you as soon as possible."
+          title="Contact Me"
+          subtitle="Interested in backend development opportunities or collaboration? Get in touch."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
@@ -120,8 +120,8 @@ export function Contact({ presetProjectType }: ContactProps) {
               <div>
                 <h3 className="text-white font-semibold text-lg mb-2">Let's Talk</h3>
                 <p className="text-navy-400 text-sm leading-relaxed">
-                  Whether you have a project in mind or just want to say hello, I'd love to hear
-                  from you. Fill out the form and I'll respond as soon as I can.
+                  Whether you have a backend opportunity or a project in mind, send a message
+                  and I’ll get back to you as soon as possible.
                 </p>
               </div>
 

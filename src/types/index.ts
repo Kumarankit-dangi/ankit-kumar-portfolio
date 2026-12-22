@@ -1,7 +1,7 @@
 export interface Project {
   id: number;
   name: string;
-  category: 'Business' | 'React' | 'Full Stack' | 'Frontend';
+  category: 'Backend';
   description: string;
   longDescription: string;
   features: string[];
@@ -49,11 +49,10 @@ export type EnquiryStatus = 'New' | 'Contacted' | 'Completed' | 'Archived';
 export const ENQUIRY_STATUSES: EnquiryStatus[] = ['New', 'Contacted', 'Completed', 'Archived'];
 
 export const PROJECT_TYPES = [
-  'Business Website',
-  'Landing Page',
-  'React Website',
-  'E-Commerce',
-  'Website Fix',
+  'Backend API',
+  'Database Application',
+  'Django Application',
+  'REST API Integration',
   'Other',
 ] as const;
 

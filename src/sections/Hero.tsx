@@ -1,22 +1,21 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, Briefcase, Sparkles, Code2, Terminal } from 'lucide-react';
+import { ArrowRight, Download, Code2, Terminal } from 'lucide-react';
 import { scrollToSection } from '@/utils/scroll';
 import { SocialLinks } from '@/components/SocialLinks';
 
-const TECH_BADGES = ['React', 'TypeScript', 'JavaScript', 'Node.js', 'Python', 'MySQL'];
+const TECH_BADGES = ['Python', 'Django', 'DRF', 'REST APIs', 'MongoDB', 'SQL'];
 
 const CODE_LINES = [
-  { text: 'const developer = {', indent: 0 },
+  { text: 'developer = {', indent: 0 },
   { text: 'name: "Ankit Kumar",', indent: 1 },
-  { text: 'role: "Full-Stack Developer",', indent: 1 },
+  { text: 'role: "Python Backend Developer",', indent: 1 },
   { text: 'location: "India",', indent: 1 },
-  { text: 'skills: ["React", "Node", "TS"],', indent: 1 },
-  { text: 'available: true,', indent: 1 },
-  { text: '};', indent: 0 },
-  { text: '', indent: 0 },
-  { text: 'function buildWebsite(idea) {', indent: 0 },
-  { text: 'return design(idea) + develop();', indent: 1 },
+  { text: 'skills: ["Python", "Django", "REST APIs"],', indent: 1 },
+  { text: 'available: True,', indent: 1 },
   { text: '}', indent: 0 },
+  { text: '', indent: 0 },
+  { text: 'def build_backend(idea):', indent: 0 },
+  { text: 'return scalable_api(idea)', indent: 1 },
 ];
 
 export function Hero() {
@@ -44,7 +43,7 @@ export function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-400"></span>
                 </span>
-                AVAILABLE FOR FREELANCE PROJECTS
+                OPEN TO BACKEND OPPORTUNITIES
               </span>
             </motion.div>
 
@@ -54,7 +53,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-tight"
             >
-              Hi, I'm Ankit Kumar.
+              Hi, I'm Ankit Kumar
             </motion.h1>
 
             <motion.p
@@ -63,7 +62,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-2xl sm:text-3xl lg:text-4xl font-bold gradient-text leading-tight"
             >
-              I Build Modern Websites That Help Businesses Grow.
+              Python Developer | Python Backend Developer
             </motion.p>
 
             <motion.p
@@ -72,8 +71,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="text-navy-300 text-lg max-w-xl leading-relaxed"
             >
-              Full-Stack Web Developer focused on building modern, responsive and user-friendly
-              websites and web applications.
+              Building scalable backend applications, REST APIs, and database-driven solutions using Python.
             </motion.p>
 
             <motion.div
@@ -86,16 +84,17 @@ export function Hero() {
                 onClick={() => scrollToSection('projects')}
                 className="flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-gradient-to-r from-accent-600 to-accent-500 rounded-xl hover:shadow-xl hover:shadow-accent-500/30 transition-all"
               >
-                View My Work
+                View Projects
                 <ArrowRight className="w-4 h-4" />
               </button>
-              <button
-                onClick={() => scrollToSection('contact')}
+              <a
+                href="/resume/Ankit-Kumar-Resume.pdf"
+                download
                 className="flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-white/5 border border-white/15 rounded-xl hover:bg-white/10 transition-all"
               >
-                <Briefcase className="w-4 h-4" />
-                Start a Project
-              </button>
+                <Download className="w-4 h-4" />
+                Download Resume
+              </a>
             </motion.div>
 
             <motion.div

@@ -25,7 +25,7 @@ export function Projects() {
         <SectionHeading
           badge="Projects"
           title="Featured Projects"
-          subtitle="Real projects I've built using modern web technologies."
+          subtitle="Backend projects focused on Python APIs, databases, and application workflows."
         />
 
         {/* Filter buttons */}

@@ -1,4 +1,4 @@
-import { Github, Linkedin, Instagram } from 'lucide-react';
+import { Github, Linkedin } from 'lucide-react';
 import { SOCIAL_LINKS } from '@/data/socialLinks';
 
 function isRealUrl(url: string): boolean {
@@ -26,9 +26,6 @@ export function SocialLinks({ size = 'md', className = '' }: SocialLinksProps) {
   const links = [
     { url: SOCIAL_LINKS.github, label: 'GitHub', icon: <Github className={iconSizes[size]} /> },
     { url: SOCIAL_LINKS.linkedin, label: 'LinkedIn', icon: <Linkedin className={iconSizes[size]} /> },
-    { url: SOCIAL_LINKS.instagram, label: 'Instagram', icon: <Instagram className={iconSizes[size]} /> },
-    { url: SOCIAL_LINKS.fiverr, label: 'Fiverr', text: 'Fi' },
-    { url: SOCIAL_LINKS.upwork, label: 'Upwork', text: 'Up' },
   ];
 
   return (

@@ -4,9 +4,9 @@ import { SocialLinks } from '@/components/SocialLinks';
 const QUICK_LINKS = [
   { label: 'Home', id: 'home' },
   { label: 'About', id: 'about' },
-  { label: 'Services', id: 'services' },
+  { label: 'Skills', id: 'skills' },
+  { label: 'Experience', id: 'experience' },
   { label: 'Projects', id: 'projects' },
-  { label: 'Process', id: 'process' },
   { label: 'Contact', id: 'contact' },
 ];
 
@@ -23,11 +23,11 @@ export function Footer() {
               </span>
               <div>
                 <p className="text-white font-semibold text-lg">Ankit Kumar</p>
-                <p className="text-navy-400 text-sm">Full-Stack Web Developer</p>
+                <p className="text-navy-400 text-sm">Python Developer | Python Backend Developer</p>
               </div>
             </div>
             <p className="text-navy-400 text-sm max-w-xs leading-relaxed">
-              Building modern, responsive websites and web applications that help businesses grow.
+              Building scalable backend applications, REST APIs, and database-driven solutions using Python.
             </p>
           </div>
 

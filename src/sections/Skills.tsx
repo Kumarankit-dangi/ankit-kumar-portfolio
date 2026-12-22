@@ -1,10 +1,9 @@
 import { motion } from 'framer-motion';
-import { Monitor, Server, Code2, Database, Wrench } from 'lucide-react';
+import { Server, Code2, Database, Wrench } from 'lucide-react';
 import { SectionHeading } from '@/components/SectionHeading';
 import { SKILL_CATEGORIES } from '@/data/portfolio';
 
 const ICONS: Record<string, React.ReactNode> = {
-  Monitor: <Monitor className="w-6 h-6" />,
   Server: <Server className="w-6 h-6" />,
   Code2: <Code2 className="w-6 h-6" />,
   Database: <Database className="w-6 h-6" />,

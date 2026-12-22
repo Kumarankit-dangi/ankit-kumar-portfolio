@@ -7,133 +7,49 @@ import type { Project, Service, SkillCategory } from '@/types';
 export const PROJECTS: Project[] = [
   {
     id: 1,
-    name: 'Medical Shop / Pharmacy Website',
-    category: 'Business',
+    name: 'Ledger',
+    category: 'Backend',
     description:
-      'A modern pharmacy website designed to present products and services while making it easy for customers to contact the business.',
+      'A Python backend project for managing ledger records and database-driven application workflows.',
     longDescription:
-      'A modern pharmacy website built to present products and services clearly while making it easy for customers to reach out. The site features a clean product catalog, service highlights, and a contact section that helps customers connect with the pharmacy quickly.',
+      'Ledger is a Python-based backend application focused on structured record management and database operations. It demonstrates backend development principles including data modeling, CRUD workflows, validation, and maintainable application logic.',
     features: [
-      'Product catalog with categories',
-      'Service highlights section',
-      'Contact form for customer enquiries',
-      'Responsive design for all devices',
-      'Clean, professional UI',
+      'Structured ledger record management',
+      'Database-backed CRUD workflows',
+      'Python Object-Oriented design',
+      'Input validation and error handling',
+      'Backend-focused application architecture',
     ],
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
-    liveUrl: 'https://medicalshop-murex.vercel.app/',
-    githubUrl: 'https://github.com/Kumarankit-dangi/medicalshop',
+    technologies: ['Python', 'SQL', 'Django', 'REST APIs'],
+    liveUrl: '',
+    githubUrl: '',
     image: '/projects/medical-shop.svg',
     gradient: 'from-emerald-500/20 to-teal-500/20',
   },
   {
     id: 2,
-    name: 'Vidya Classes Promotional Website',
-    category: 'React',
+    name: 'Multi-Tenant Billing and Invoice API',
+    category: 'Backend',
     description:
-      'A modern promotional website for an educational institute, designed to present courses, achievements, admission information and contact options.',
+      'Backend REST APIs for invoice and transaction workflows in a multi-tenant billing system.',
     longDescription:
-      'A promotional website for an educational institute that showcases courses, student achievements, admission details, and contact options. The design is clean and professional, helping the institute build trust with prospective students and parents.',
+      'A practical backend API project involving invoice updates, invoice deletion, tenant isolation, request validation, and idempotency handling. MongoDB is used to manage invoice and transaction data, with API behavior tested through Postman.',
     features: [
-      'Course catalog with details',
-      'Achievements and stats section',
-      'Admission information page',
-      'Contact and enquiry form',
-      'Fully responsive layout',
+      'Update and delete invoice REST APIs',
+      'Tenant isolation and request validation',
+      'Idempotency handling',
+      'MongoDB invoice and transaction data',
+      'Postman endpoint testing',
     ],
-    technologies: ['React', 'TypeScript', 'Tailwind CSS'],
-    liveUrl: 'https://kumarankit-dangi.github.io/vidya-coaching/',
-    githubUrl: 'https://github.com/Kumarankit-dangi/vidya-coaching',
-    image: '/projects/vidya-classes.svg',
-    gradient: 'from-blue-500/20 to-indigo-500/20',
-  },
-  {
-    id: 3,
-    name: 'ChhatSong.com',
-    category: 'Frontend',
-    description:
-      'ChhatSong.com is a music-focused website created to provide users with an easy way to explore and enjoy Chhath Puja songs and related music content.',
-    longDescription:
-      'A music-focused website designed around Chhath Puja songs and music discovery. ChhatSong.com provides users with an easy way to explore and enjoy Chhath Puja songs and related music content, with a clean and responsive interface that works across all devices.',
-    features: [
-      'Chhath Puja song collection',
-      'Music content discovery',
-      'Responsive design for all devices',
-      'Clean and intuitive UI',
-      'Fast and lightweight frontend',
-    ],
-    technologies: ['HTML', 'CSS', 'JavaScript', 'Responsive Web Design'],
-    liveUrl: 'https://chhathsong.com/',
-    githubUrl: 'https://github.com/Kumarankit-dangi/chhatsong-website',
-    image: '/projects/chhatsong.svg',
-    gradient: 'from-amber-500/20 to-red-500/20',
-  },
-  {
-    id: 4,
-    name: 'Toy Shop Website',
-    category: 'Frontend',
-    description:
-      'A responsive toy store website with modern UI, product sections and customer-friendly navigation.',
-    longDescription:
-      'A responsive toy store website with a modern, playful UI. It features product sections, category navigation, and a customer-friendly layout that makes browsing products simple and enjoyable.',
-    features: [
-      'Product showcase sections',
-      'Category-based navigation',
-      'Responsive grid layout',
-      'Interactive UI elements',
-      'Clean and playful design',
-    ],
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    liveUrl: 'https://kumarankit-dangi.github.io/ToySHOP/',
-    githubUrl: 'https://github.com/Kumarankit-dangi/ToySHOP',
-    image: '/projects/toy-shop.svg',
-    gradient: 'from-orange-500/20 to-amber-500/20',
-  },
-  {
-    id: 5,
-    name: 'Job Portal & Resume Builder',
-    category: 'Full Stack',
-    description:
-      'A job portal concept where users can search and apply for jobs and create professional ATS-friendly resumes.',
-    longDescription:
-      'A full-stack job portal concept that lets users search and apply for jobs and build professional, ATS-friendly resumes. The application combines a React frontend with a Node.js backend and a MySQL database to manage job listings, applications, and resume data.',
-    features: [
-      'Job search and filtering',
-      'Job application system',
-      'ATS-friendly resume builder',
-      'User authentication',
-      'Backend API with database integration',
-    ],
-    technologies: ['React', 'Node.js', 'MySQL', 'JavaScript'],
-    liveUrl: 'JOB_PORTAL_LIVE_URL',
-    githubUrl: 'JOB_PORTAL_GITHUB_URL',
+    technologies: ['Python', 'REST APIs', 'MongoDB', 'Postman'],
+    liveUrl: '',
+    githubUrl: '',
     image: '/projects/job-portal.svg',
     gradient: 'from-purple-500/20 to-pink-500/20',
   },
-  {
-    id: 6,
-    name: 'Smart Village Portal — Gram Sahayak',
-    category: 'Full Stack',
-    description:
-      'A digital village portal concept providing village information, government schemes, complaints, notices and emergency contacts.',
-    longDescription:
-      'A digital village portal concept that provides village information, government schemes, a complaint system, public notices, and emergency contacts. The portal is designed to bridge the digital divide by making village services and information accessible online.',
-    features: [
-      'Village information dashboard',
-      'Government schemes directory',
-      'Complaint submission system',
-      'Public notices board',
-      'Emergency contacts directory',
-    ],
-    technologies: ['React', 'Node.js', 'MySQL'],
-    liveUrl: 'https://inquisitive-chimera-6459a0.netlify.app/',
-    githubUrl: 'https://github.com/Kumarankit-dangi/gram-sahayak',
-    image: '/projects/gram-sahayak.svg',
-    gradient: 'from-green-500/20 to-lime-500/20',
-  },
 ];
 
-export const PROJECT_FILTERS = ['All', 'Business', 'React', 'Full Stack', 'Frontend'] as const;
+export const PROJECT_FILTERS = ['All', 'Backend'] as const;
 
 export const SERVICES: Service[] = [
   {
@@ -182,39 +98,44 @@ export const SERVICES: Service[] = [
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    title: 'Frontend',
-    icon: 'Monitor',
-    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript', 'Tailwind CSS'],
-  },
-  {
-    title: 'Backend',
-    icon: 'Server',
-    skills: ['Node.js', 'Express.js'],
-  },
-  {
     title: 'Programming',
     icon: 'Code2',
-    skills: ['Python', 'Java', 'C++'],
+    skills: ['Python', 'Object-Oriented Programming', 'Data Structures and Algorithms'],
+  },
+  {
+    title: 'Python Backend',
+    icon: 'Server',
+    skills: ['Django', 'Django REST Framework', 'REST API Development', 'CRUD Operations', 'Authentication', 'MVT Architecture'],
   },
   {
     title: 'Database',
     icon: 'Database',
-    skills: ['MySQL', 'SQL', 'PostgreSQL'],
+    skills: ['SQL', 'MySQL', 'MongoDB'],
+  },
+  {
+    title: 'API Testing',
+    icon: 'Wrench',
+    skills: ['Postman', 'HTTP Methods', 'Status Codes', 'Request and Response Validation'],
   },
   {
     title: 'Tools',
     icon: 'Wrench',
-    skills: ['Git', 'GitHub', 'VS Code', 'Vercel'],
+    skills: ['Git', 'GitHub', 'VS Code'],
+  },
+  {
+    title: 'Python Concepts',
+    icon: 'Code2',
+    skills: ['Exception Handling', 'File Handling', 'Modules and Packages', 'Debugging', 'Error Handling'],
   },
 ];
 
 export const FOCUS_AREAS = [
-  'Frontend Development',
-  'Backend Development',
-  'Database Integration',
-  'Responsive Web Design',
-  'Business Websites',
-  'Web Applications',
+  'Python Programming',
+  'Backend Application Development',
+  'REST API Development',
+  'Database Management',
+  'Django and Django REST Framework',
+  'Problem-Solving',
 ];
 
 export const PROCESS_STEPS = [

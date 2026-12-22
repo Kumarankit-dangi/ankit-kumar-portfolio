@@ -26,14 +26,15 @@ export function About() {
             </div>
 
             <p className="text-navy-200 text-lg leading-relaxed">
-              I'm a Computer Science student and aspiring Full-Stack Web Developer focused on
-              building modern websites and practical web applications.
+              I'm a Computer Science and Engineering student graduating in 2027, focused on Python
+              programming and backend development.
             </p>
 
             <p className="text-navy-400 leading-relaxed">
-              Currently focused on improving my skills in full-stack development, Python, DSA and
-              modern web technologies. I believe in building websites that not only look great but
-              also solve real business problems and help businesses grow online.
+              I build reliable backend applications with Django and Django REST Framework, REST APIs,
+              database-backed features, and structured Object-Oriented Python code. I strengthen my
+              problem-solving skills through data structures and algorithms while applying practical
+              knowledge of authentication, CRUD operations, API testing, and database management.
             </p>
 
             <div>
